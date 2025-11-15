@@ -1,0 +1,15 @@
+[workspace]
+authors = ["huziy <guziy.sasha@gmail.com>"]
+channels = ["conda-forge"]
+name = "hvplot-demo"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+serve = "panel serve src/main.py --dev --autoreload"
+
+[dependencies]
+hvplot = ">=0.12.1,<0.13"
+panel = ">=1.8.2,<2"
+python = ">=3.14.0,<3.15"
+watchfiles = ">=1.1.1,<2"
